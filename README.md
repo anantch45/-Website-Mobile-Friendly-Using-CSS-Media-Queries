@@ -1,4 +1,4 @@
-# -Website-Mobile-Friendly-Using-CSS-Media-Queries
+# Website Mobile Friendly Using CSS Media Queries
 # Responsive Website - Task 4
 
 ## 📱 Objective
