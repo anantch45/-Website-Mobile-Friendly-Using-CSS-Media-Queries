@@ -14,9 +14,6 @@ This project converts a static desktop-only webpage into a responsive, mobile-fr
 - HTML
 - CSS
 
-## 📸 Screenshots
-*(Add screenshots of desktop and mobile views here if possible)*
-
 ## ✅ Outcome
 Gained hands-on experience in:
 - Responsive web design
